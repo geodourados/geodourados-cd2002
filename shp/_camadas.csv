@@ -1,0 +1,431 @@
+﻿nivel;camada;geometria;feicoes;arquivo
+0;Área do Desenho;pol;2;000_Area_do_Desenho_pol.shp
+1;Indice;lin;28;001_Indice_lin.shp
+1;Indice;txt;25;001_Indice_txt.shp
+2;setores;pol;6;002_setores_pol.shp
+3;Bairros;pol;400;003_Bairros_pol.shp
+3;Bairros;txt;4;003_Bairros_txt.shp
+4;Evolucao Loteamento;pol;373;004_Evolucao_Loteamento_pol.shp
+4;Evolucao Loteamento;lin;42;004_Evolucao_Loteamento_lin.shp
+5;LEGENDA EVOLUÇÃO;txt;7;005_LEGENDA_EVOLUCAO_txt.shp
+5;LEGENDA EVOLUÇÃO;pol;7;005_LEGENDA_EVOLUCAO_pol.shp
+5;LEGENDA EVOLUÇÃO;lin;1;005_LEGENDA_EVOLUCAO_lin.shp
+6;Setor;lin;3;006_Setor_lin.shp
+6;Setor;pol;1;006_Setor_pol.shp
+6;Setor;txt;6;006_Setor_txt.shp
+6;Setor;pto;6;006_Setor_pto.shp
+7;Divisao de Bairros;pol;183;007_Divisao_de_Bairros_pol.shp
+7;Divisao de Bairros;lin;19;007_Divisao_de_Bairros_lin.shp
+8;Nome de Bairros;txt;333;008_Nome_de_Bairros_txt.shp
+8;Nome de Bairros;lin;3;008_Nome_de_Bairros_lin.shp
+10;Divisao Bairro Maxi;pol;209;010_Divisao_Bairro_Maxi_pol.shp
+10;Divisao Bairro Maxi;lin;1;010_Divisao_Bairro_Maxi_lin.shp
+11;Texto Município;txt;1;011_Texto_Municipio_txt.shp
+12;Perimetro Urbano;pol;1;012_Perimetro_Urbano_pol.shp
+12;Perimetro Urbano;lin;1;012_Perimetro_Urbano_lin.shp
+13;Texto Prefeitura1;txt;2;013_Texto_Prefeitura1_txt.shp
+14;BRASÃO - MONO;pol;49;014_BRASAO_MONO_pol.shp
+14;BRASÃO - MONO;lin;93;014_BRASAO_MONO_lin.shp
+14;BRASÃO - MONO;txt;27;014_BRASAO_MONO_txt.shp
+16;Texto Prefeitura;txt;2;016_Texto_Prefeitura_txt.shp
+17;Novo Perimetro;pol;1;017_Novo_Perimetro_pol.shp
+17;Novo Perimetro;txt;70;017_Novo_Perimetro_txt.shp
+17;Novo Perimetro;pto;70;017_Novo_Perimetro_pto.shp
+18;Perímetro;pol;1;018_Perimetro_pol.shp
+19;Mais Novo Ainda;pol;1;019_Mais_Novo_Ainda_pol.shp
+19;Mais Novo Ainda;txt;79;019_Mais_Novo_Ainda_txt.shp
+19;Mais Novo Ainda;pto;79;019_Mais_Novo_Ainda_pto.shp
+20;Localiza nome bairros;txt;172;020_Localiza_nome_bairros_txt.shp
+20;Localiza nome bairros;lin;1;020_Localiza_nome_bairros_lin.shp
+21;Quadrantes;txt;18;021_Quadrantes_txt.shp
+22;Texto Município1;txt;1;022_Texto_Municipio1_txt.shp
+24;Uso do Solo;pol;36;024_Uso_do_Solo_pol.shp
+25;Vias de Acesso;lin;180;025_Vias_de_Acesso_lin.shp
+26;Legenda Uso do Solo;txt;12;026_Legenda_Uso_do_Solo_txt.shp
+26;Legenda Uso do Solo;pol;11;026_Legenda_Uso_do_Solo_pol.shp
+26;Legenda Uso do Solo;lin;1;026_Legenda_Uso_do_Solo_lin.shp
+27;Texto Uso do Solo;txt;46;027_Texto_Uso_do_Solo_txt.shp
+28;Orto florestal;pol;1;028_Orto_florestal_pol.shp
+29;NOME DE CÓRREGOS;txt;237;029_NOME_DE_CORREGOS_txt.shp
+30;Corregos;pol;7;030_Corregos_pol.shp
+30;Corregos;lin;38;030_Corregos_lin.shp
+31;P-M-D;txt;12;031_P_M_D_txt.shp
+31;P-M-D;pol;9;031_P_M_D_pol.shp
+32;Nome Córregos1;txt;18;032_Nome_Corregos1_txt.shp
+33;Cerca-Copia;lin;193;033_Cerca_Copia_lin.shp
+33;Cerca-Copia;txt;1;033_Cerca_Copia_txt.shp
+33;Cerca-Copia;pol;1;033_Cerca_Copia_pol.shp
+34;Canteiros (Meio Fio);pol;365;034_Canteiros_Meio_Fio_pol.shp
+34;Canteiros (Meio Fio);lin;138;034_Canteiros_Meio_Fio_lin.shp
+34;Canteiros (Meio Fio);pto;19;034_Canteiros_Meio_Fio_pto.shp
+37;Postos de Combustiveis;pto;30;037_Postos_de_Combustiveis_pto.shp
+38;Raio de 500m - Postos;pto;28;038_Raio_de_500m_Postos_pto.shp
+39;Nome dos Postos;txt;61;039_Nome_dos_Postos_txt.shp
+45;Rede de Agua Pluvial;lin;243;045_Rede_de_Agua_Pluvial_lin.shp
+48;Rede de Agua Tratada;lin;995;048_Rede_de_Agua_Tratada_lin.shp
+49;Centro de Reservacao;pol;4;049_Centro_de_Reservacao_pol.shp
+49;Centro de Reservacao;txt;3;049_Centro_de_Reservacao_txt.shp
+50;Pocos;pto;11;050_Pocos_pto.shp
+50;Pocos;txt;11;050_Pocos_txt.shp
+51;Adutora;lin;2;051_Adutora_lin.shp
+52;Hidrantes;pto;36;052_Hidrantes_pto.shp
+53;Legenda Agua Tratada;txt;6;053_Legenda_Agua_Tratada_txt.shp
+53;Legenda Agua Tratada;pol;2;053_Legenda_Agua_Tratada_pol.shp
+53;Legenda Agua Tratada;lin;2;053_Legenda_Agua_Tratada_lin.shp
+53;Legenda Agua Tratada;pto;2;053_Legenda_Agua_Tratada_pto.shp
+56;Linhas Laranjas;lin;5;056_Linhas_Laranjas_lin.shp
+57;Linhas Bege;lin;3;057_Linhas_Bege_lin.shp
+58;Nao Atuacao dos Carroce;lin;82;058_Nao_Atuacao_dos_Carroce_lin.shp
+59;Linhas Verdes;lin;5;059_Linhas_Verdes_lin.shp
+60;Linhas Marron;lin;2;060_Linhas_Marron_lin.shp
+61;Quadrantes;pol;14;061_Quadrantes_pol.shp
+62;Quadrante central;pol;1;062_Quadrante_central_pol.shp
+63;Numeros;txt;14;063_Numeros_txt.shp
+66;Setor Rosa;pol;2;066_Setor_Rosa_pol.shp
+67;Setor Roxo;pol;5;067_Setor_Roxo_pol.shp
+68;Setor Marron;pol;1;068_Setor_Marron_pol.shp
+69;Setor Laranja;pol;2;069_Setor_Laranja_pol.shp
+70;Setor Cinza;pol;2;070_Setor_Cinza_pol.shp
+70;Setor Cinza;lin;1;070_Setor_Cinza_lin.shp
+71;Setor Amarelo;pol;5;071_Setor_Amarelo_pol.shp
+72;Setor Verde;pol;1;072_Setor_Verde_pol.shp
+73;NumeroSetoresLixo;txt;17;073_NumeroSetoresLixo_txt.shp
+74;Legenda Coleta do Lixo;pol;7;074_Legenda_Coleta_do_Lixo_pol.shp
+74;Legenda Coleta do Lixo;txt;7;074_Legenda_Coleta_do_Lixo_txt.shp
+75;Area  Aten. p/ Esgot;pto;3;075_Area_Aten_p_Esgot_pto.shp
+75;Area  Aten. p/ Esgot;pol;7;075_Area_Aten_p_Esgot_pol.shp
+76;LegendaAreaEsgoto;pto;1;076_LegendaAreaEsgoto_pto.shp
+76;LegendaAreaEsgoto;txt;1;076_LegendaAreaEsgoto_txt.shp
+77;Texto Esgoto;txt;3;077_Texto_Esgoto_txt.shp
+79;Regiões do OP;pol;11;079_Regioes_do_OP_pol.shp
+80;Numero das Regioes OP;pto;9;080_Numero_das_Regioes_OP_pto.shp
+80;Numero das Regioes OP;txt;9;080_Numero_das_Regioes_OP_txt.shp
+83;Regioes Urbanas;pol;15;083_Regioes_Urbanas_pol.shp
+84;Regioes Urbanas 2;pol;13;084_Regioes_Urbanas_2_pol.shp
+85;NumeroRegioesUrb;txt;11;085_NumeroRegioesUrb_txt.shp
+86;LegendaRegioesUrb;txt;72;086_LegendaRegioesUrb_txt.shp
+86;LegendaRegioesUrb;pol;1;086_LegendaRegioesUrb_pol.shp
+86;LegendaRegioesUrb;lin;6;086_LegendaRegioesUrb_lin.shp
+89;Area de Preservação;pol;10;089_Area_de_Preservacao_pol.shp
+90;Vias Est. Principais;lin;14;090_Vias_Est_Principais_lin.shp
+91;Vias Est. Planejadas;lin;83;091_Vias_Est_Planejadas_lin.shp
+91;Vias Est. Planejadas;pto;12;091_Vias_Est_Planejadas_pto.shp
+92;Vias Est. Secundárias;lin;119;092_Vias_Est_Secundarias_lin.shp
+94;Legenda Sistema Viario;txt;6;094_Legenda_Sistema_Viario_txt.shp
+94;Legenda Sistema Viario;pol;2;094_Legenda_Sistema_Viario_pol.shp
+94;Legenda Sistema Viario;lin;3;094_Legenda_Sistema_Viario_lin.shp
+95;EixosPrincipais 1;lin;11;095_EixosPrincipais_1_lin.shp
+96;Textos Principais A;txt;30;096_Textos_Principais_A_txt.shp
+97;Textos Principais B;txt;54;097_Textos_Principais_B_txt.shp
+98;Textos Estradas 01;txt;723;098_Textos_Estradas_01_txt.shp
+99;Eixos Segmen Estradas;lin;209;099_Eixos_Segmen_Estradas_lin.shp
+100;Eixos Estradas;lin;246;100_Eixos_Estradas_lin.shp
+101;Eixos Logradouros;lin;888;101_Eixos_Logradouros_lin.shp
+102;Textos Logradouros;txt;6069;102_Textos_Logradouros_txt.shp
+102;Textos Logradouros;lin;1;102_Textos_Logradouros_lin.shp
+103;Textos Principais 01;txt;315;103_Textos_Principais_01_txt.shp
+104;Eixos Principais 2;lin;60;104_Eixos_Principais_2_lin.shp
+105;Textos Principais 02;txt;627;105_Textos_Principais_02_txt.shp
+106;Eixos Segmentados;lin;6923;106_Eixos_Segmentados_lin.shp
+107;Textos Estradas (ruas);txt;1942;107_Textos_Estradas_ruas_txt.shp
+108;Textos Estradas 02;txt;1256;108_Textos_Estradas_02_txt.shp
+109;Rodovias Principais;lin;13;109_Rodovias_Principais_lin.shp
+110;Divisao de Zonas;pol;70;110_Divisao_de_Zonas_pol.shp
+110;Divisao de Zonas;lin;156;110_Divisao_de_Zonas_lin.shp
+111;Textos Rodovias 1;txt;24;111_Textos_Rodovias_1_txt.shp
+112;Textos Rodovias 2;txt;44;112_Textos_Rodovias_2_txt.shp
+113;Textos Rodovias 3;txt;72;113_Textos_Rodovias_3_txt.shp
+114;Textos Rodovias 4;txt;135;114_Textos_Rodovias_4_txt.shp
+115;Numero de Zonas;txt;200;115_Numero_de_Zonas_txt.shp
+116;Textos Rodovias Princip;txt;13;116_Textos_Rodovias_Princip_txt.shp
+120;Lotes Chaveados;pol;57234;120_Lotes_Chaveados_pol.shp
+120;Lotes Chaveados;lin;2100;120_Lotes_Chaveados_lin.shp
+120;Lotes Chaveados;pto;10;120_Lotes_Chaveados_pto.shp
+146;Textos Creches;txt;69;146_Textos_Creches_txt.shp
+147;TextosEsParticulares;txt;47;147_TextosEsParticulares_txt.shp
+148;Textos Universidades;txt;4;148_Textos_Universidades_txt.shp
+149;Textos Es. Estaduais;txt;40;149_Textos_Es_Estaduais_txt.shp
+150;Escolas ParticularesPN;pto;20;150_Escolas_ParticularesPN_pto.shp
+151;Universidades PN;pto;4;151_Universidades_PN_pto.shp
+152;Escolas EstaduaisPN;pto;19;152_Escolas_EstaduaisPN_pto.shp
+153;Creches PN;pol;19;153_Creches_PN_pol.shp
+154;Escolas Municipais PN;pto;31;154_Escolas_Municipais_PN_pto.shp
+155;Escolas Particulares;pto;20;155_Escolas_Particulares_pto.shp
+156;Universidades;pto;4;156_Universidades_pto.shp
+157;Escolas Estaduais;pto;19;157_Escolas_Estaduais_pto.shp
+158;Creches;pol;19;158_Creches_pol.shp
+159;Escolas Municipais;pto;49;159_Escolas_Municipais_pto.shp
+160;Textos Es. Municipais;txt;113;160_Textos_Es_Municipais_txt.shp
+160;Textos Es. Municipais;lin;3;160_Textos_Es_Municipais_lin.shp
+161;LegendaEscolaCreche;pto;4;161_LegendaEscolaCreche_pto.shp
+161;LegendaEscolaCreche;txt;6;161_LegendaEscolaCreche_txt.shp
+161;LegendaEscolaCreche;pol;2;161_LegendaEscolaCreche_pol.shp
+165;PSFs;pol;18;165_PSFs_pol.shp
+165;PSFs;txt;1;165_PSFs_txt.shp
+165;PSFs;lin;43;165_PSFs_lin.shp
+166;PACs;pol;12;166_PACs_pol.shp
+167;Numeros PACs;txt;12;167_Numeros_PACs_txt.shp
+168;Numeros PSFs;txt;17;168_Numeros_PSFs_txt.shp
+169;Sede de PSF;pto;12;169_Sede_de_PSF_pto.shp
+169;Sede de PSF;txt;9;169_Sede_de_PSF_txt.shp
+170;Legenda PACs e PSFs;pol;2;170_Legenda_PACs_e_PSFs_pol.shp
+170;Legenda PACs e PSFs;txt;2;170_Legenda_PACs_e_PSFs_txt.shp
+171;Tipo A - PN;pol;1;171_Tipo_A_PN_pol.shp
+172;Postos e Hospitais PN;pol;25;172_Postos_e_Hospitais_PN_pol.shp
+173;Tipo A;pol;1;173_Tipo_A_pol.shp
+174;Postos e Hospitais;pol;28;174_Postos_e_Hospitais_pol.shp
+175;Texto Postos/Hospitais;txt;53;175_Texto_Postos_Hospitais_txt.shp
+176;LegendaPostosHospital;txt;6;176_LegendaPostosHospital_txt.shp
+176;LegendaPostosHospital;pol;6;176_LegendaPostosHospital_pol.shp
+177;Texto Tipo A;txt;3;177_Texto_Tipo_A_txt.shp
+180;distrito;lin;28;180_distrito_lin.shp
+180;distrito;pol;13;180_distrito_pol.shp
+180;distrito;txt;3;180_distrito_txt.shp
+181;logradouro distrito;txt;14;181_logradouro_distrito_txt.shp
+182;Nome Corrego Distrito;txt;14;182_Nome_Corrego_Distrito_txt.shp
+246;Policia Militar PN;pto;4;246_Policia_Militar_PN_pto.shp
+247;Policia Civil PN;pto;4;247_Policia_Civil_PN_pto.shp
+248;Guarda Municipal PN;pto;7;248_Guarda_Municipal_PN_pto.shp
+249;Policia Federal PN;pto;1;249_Policia_Federal_PN_pto.shp
+250;Policia Militar;pto;4;250_Policia_Militar_pto.shp
+251;Policia Civil;pto;4;251_Policia_Civil_pto.shp
+252;Guarda Municipal;pto;8;252_Guarda_Municipal_pto.shp
+253;Policia Federal;pto;1;253_Policia_Federal_pto.shp
+254;Legenda Policias;pto;5;254_Legenda_Policias_pto.shp
+254;Legenda Policias;txt;6;254_Legenda_Policias_txt.shp
+254;Legenda Policias;pol;1;254_Legenda_Policias_pol.shp
+255;Texto Policia Militar;txt;7;255_Texto_Policia_Militar_txt.shp
+256;Texto Policia Civil;txt;6;256_Texto_Policia_Civil_txt.shp
+257;Texto Guarda Municipal;txt;14;257_Texto_Guarda_Municipal_txt.shp
+258;Texto Policia Federal;txt;1;258_Texto_Policia_Federal_txt.shp
+260;J. Paulo/ Pq Nações;lin;1;260_J_Paulo_Pq_Nacoes_lin.shp
+260;J. Paulo/ Pq Nações;txt;27;260_J_Paulo_Pq_Nacoes_txt.shp
+261;Jd. Oliveira/J Paulo II;lin;1;261_Jd_Oliveira_J_Paulo_II_lin.shp
+261;Jd. Oliveira/J Paulo II;txt;11;261_Jd_Oliveira_J_Paulo_II_txt.shp
+262;Ayde Piratininga;lin;1;262_Ayde_Piratininga_lin.shp
+262;Ayde Piratininga;txt;20;262_Ayde_Piratininga_txt.shp
+263;Monte Líbano;lin;1;263_Monte_Libano_lin.shp
+263;Monte Líbano;txt;25;263_Monte_Libano_txt.shp
+264;4º Plano;lin;1;264_4o_Plano_lin.shp
+264;4º Plano;txt;12;264_4o_Plano_txt.shp
+265;4º Plano_via R cafelan;lin;1;265_4o_Plano_via_R_cafelan_lin.shp
+265;4º Plano_via R cafelan;txt;14;265_4o_Plano_via_R_cafelan_txt.shp
+266;Cach/ Jd. Itália;lin;1;266_Cach_Jd_Italia_lin.shp
+266;Cach/ Jd. Itália;txt;17;266_Cach_Jd_Italia_txt.shp
+267;Jd Itália/ Cacho;lin;1;267_Jd_Italia_Cacho_lin.shp
+267;Jd Itália/ Cacho;txt;23;267_Jd_Italia_Cacho_txt.shp
+268;Jd Flórida/Pq Lago;lin;1;268_Jd_Florida_Pq_Lago_lin.shp
+268;Jd Flórida/Pq Lago;txt;17;268_Jd_Florida_Pq_Lago_txt.shp
+269;Pq Álvorada;lin;1;269_Pq_Alvorada_lin.shp
+269;Pq Álvorada;txt;13;269_Pq_Alvorada_txt.shp
+270;Jd. Universitário(CEUD);lin;1;270_Jd_Universitario_CEUD_lin.shp
+270;Jd. Universitário(CEUD);txt;22;270_Jd_Universitario_CEUD_txt.shp
+271;Izidro Pedrozo;lin;1;271_Izidro_Pedrozo_lin.shp
+271;Izidro Pedrozo;txt;19;271_Izidro_Pedrozo_txt.shp
+272;Colibri/ Canaã III guac;lin;1;272_Colibri_Canaa_III_guac_lin.shp
+272;Colibri/ Canaã III guac;txt;36;272_Colibri_Canaa_III_guac_txt.shp
+273;Joquei Clube;lin;1;273_Joquei_Clube_lin.shp
+273;Joquei Clube;txt;20;273_Joquei_Clube_txt.shp
+274;Santa Maria;lin;1;274_Santa_Maria_lin.shp
+274;Santa Maria;txt;24;274_Santa_Maria_txt.shp
+275;Jd Flórida IeII St-Casa;txt;11;275_Jd_Florida_IeII_St_Casa_txt.shp
+275;Jd Flórida IeII St-Casa;lin;1;275_Jd_Florida_IeII_St_Casa_lin.shp
+276;Campo Dourado;lin;1;276_Campo_Dourado_lin.shp
+276;Campo Dourado;txt;8;276_Campo_Dourado_txt.shp
+277;Braswy-PRF/Pres/Ctr/Flo;lin;2;277_Braswy_PRF_Pres_Ctr_Flo_lin.shp
+277;Braswy-PRF/Pres/Ctr/Flo;txt;3;277_Braswy_PRF_Pres_Ctr_Flo_txt.shp
+278;Jaguapiru  Jd V. Alegre;lin;1;278_Jaguapiru_Jd_V_Alegre_lin.shp
+278;Jaguapiru  Jd V. Alegre;txt;20;278_Jaguapiru_Jd_V_Alegre_txt.shp
+279;Aeroporto- Jd Flórida;lin;2;279_Aeroporto_Jd_Florida_lin.shp
+279;Aeroporto- Jd Flórida;txt;11;279_Aeroporto_Jd_Florida_txt.shp
+280;flori/ pq do lago(tab 1;lin;1;280_flori_pq_do_lago_tab_1_lin.shp
+280;flori/ pq do lago(tab 1;txt;16;280_flori_pq_do_lago_tab_1_txt.shp
+281;colibri-cana III - detr;lin;1;281_colibri_cana_III_detr_lin.shp
+281;colibri-cana III - detr;txt;22;281_colibri_cana_III_detr_txt.shp
+282;joquei - canaã iv;lin;1;282_joquei_canaa_iv_lin.shp
+282;joquei - canaã iv;txt;30;282_joquei_canaa_iv_txt.shp
+283;Legenda Bus;pol;2;283_Legenda_Bus_pol.shp
+283;Legenda Bus;txt;25;283_Legenda_Bus_txt.shp
+283;Legenda Bus;lin;23;283_Legenda_Bus_lin.shp
+500;Altimetria;lin;441;500_Altimetria_lin.shp
+500;Altimetria;pol;13;500_Altimetria_pol.shp
+505;Cotas;txt;370;505_Cotas_txt.shp
+605;Cercas/Muros;lin;1852;605_Cercas_Muros_lin.shp
+605;Cercas/Muros;pol;87;605_Cercas_Muros_pol.shp
+605;Cercas/Muros;pto;5;605_Cercas_Muros_pto.shp
+605;Cercas/Muros;txt;2;605_Cercas_Muros_txt.shp
+610;Caixa D'agua;pto;159;610_Caixa_D_agua_pto.shp
+610;Caixa D'agua;txt;1379;610_Caixa_D_agua_txt.shp
+610;Caixa D'agua;pol;1230;610_Caixa_D_agua_pol.shp
+610;Caixa D'agua;lin;11;610_Caixa_D_agua_lin.shp
+612;Hidrografia;lin;941;612_Hidrografia_lin.shp
+612;Hidrografia;pol;203;612_Hidrografia_pol.shp
+612;Hidrografia;txt;3;612_Hidrografia_txt.shp
+612;Hidrografia;pto;2;612_Hidrografia_pto.shp
+615;Construcoes/Ruinas;pol;1556;615_Construcoes_Ruinas_pol.shp
+615;Construcoes/Ruinas;txt;1575;615_Construcoes_Ruinas_txt.shp
+615;Construcoes/Ruinas;lin;50;615_Construcoes_Ruinas_lin.shp
+620;Edificacoes;lin;1990;620_Edificacoes_lin.shp
+620;Edificacoes;pol;46608;620_Edificacoes_pol.shp
+620;Edificacoes;pto;63;620_Edificacoes_pto.shp
+620;Edificacoes;txt;7;620_Edificacoes_txt.shp
+625;Cemiterio;pol;235;625_Cemiterio_pol.shp
+625;Cemiterio;pto;20;625_Cemiterio_pto.shp
+625;Cemiterio;txt;6;625_Cemiterio_txt.shp
+630;Arvores Isoladas;pto;140316;630_Arvores_Isoladas_pto.shp
+630;Arvores Isoladas;pol;1;630_Arvores_Isoladas_pol.shp
+630;Arvores Isoladas;txt;8;630_Arvores_Isoladas_txt.shp
+630;Arvores Isoladas;lin;1;630_Arvores_Isoladas_lin.shp
+635;Vegetacao;pol;1215;635_Vegetacao_pol.shp
+635;Vegetacao;txt;2169;635_Vegetacao_txt.shp
+635;Vegetacao;lin;649;635_Vegetacao_lin.shp
+635;Vegetacao;pto;63;635_Vegetacao_pto.shp
+640;Ponte/Ping/Bueiro/Esc.;pol;35;640_Ponte_Ping_Bueiro_Esc_pol.shp
+640;Ponte/Ping/Bueiro/Esc.;txt;24;640_Ponte_Ping_Bueiro_Esc_txt.shp
+640;Ponte/Ping/Bueiro/Esc.;lin;253;640_Ponte_Ping_Bueiro_Esc_lin.shp
+640;Ponte/Ping/Bueiro/Esc.;pto;139;640_Ponte_Ping_Bueiro_Esc_pto.shp
+645;Quadra Esp./C. Futebol;pol;252;645_Quadra_Esp_C_Futebol_pol.shp
+645;Quadra Esp./C. Futebol;txt;260;645_Quadra_Esp_C_Futebol_txt.shp
+645;Quadra Esp./C. Futebol;lin;123;645_Quadra_Esp_C_Futebol_lin.shp
+645;Quadra Esp./C. Futebol;pto;8;645_Quadra_Esp_C_Futebol_pto.shp
+650;Piscina;txt;647;650_Piscina_txt.shp
+650;Piscina;pol;636;650_Piscina_pol.shp
+650;Piscina;pto;17;650_Piscina_pto.shp
+650;Piscina;lin;15;650_Piscina_lin.shp
+655;Jardins/Pracas;lin;208;655_Jardins_Pracas_lin.shp
+655;Jardins/Pracas;pol;76;655_Jardins_Pracas_pol.shp
+655;Jardins/Pracas;txt;97;655_Jardins_Pracas_txt.shp
+655;Jardins/Pracas;pto;14;655_Jardins_Pracas_pto.shp
+660;Acostam./Guard Rail;lin;91;660_Acostam_Guard_Rail_lin.shp
+660;Acostam./Guard Rail;pol;1;660_Acostam_Guard_Rail_pol.shp
+665;Elemento Indefinido;pto;73;665_Elemento_Indefinido_pto.shp
+665;Elemento Indefinido;pol;14;665_Elemento_Indefinido_pol.shp
+665;Elemento Indefinido;lin;2;665_Elemento_Indefinido_lin.shp
+665;Elemento Indefinido;txt;3;665_Elemento_Indefinido_txt.shp
+670;Torre Telecomunicacao;pol;7;670_Torre_Telecomunicacao_pol.shp
+670;Torre Telecomunicacao;txt;5;670_Torre_Telecomunicacao_txt.shp
+670;Torre Telecomunicacao;lin;6;670_Torre_Telecomunicacao_lin.shp
+671;Sem Informacao;lin;3;671_Sem_Informacao_lin.shp
+671;Sem Informacao;pto;1;671_Sem_Informacao_pto.shp
+673;Orientacao Rosa;pol;4;673_Orientacao_Rosa_pol.shp
+674;Orientacao;lin;18;674_Orientacao_lin.shp
+674;Orientacao;txt;4;674_Orientacao_txt.shp
+674;Orientacao;pto;1;674_Orientacao_pto.shp
+675;Orientacao Azul;pol;4;675_Orientacao_Azul_pol.shp
+676;Caminhos/Trilhas;lin;99;676_Caminhos_Trilhas_lin.shp
+676;Caminhos/Trilhas;pol;2;676_Caminhos_Trilhas_pol.shp
+677;Rodovia;lin;245;677_Rodovia_lin.shp
+677;Rodovia;pto;1;677_Rodovia_pto.shp
+677;Rodovia;pol;18;677_Rodovia_pol.shp
+677;Rodovia;txt;4;677_Rodovia_txt.shp
+678;Canteiro;lin;73;678_Canteiro_lin.shp
+678;Canteiro;pto;1;678_Canteiro_pto.shp
+679;Via Pav/Nao Pav.;lin;3228;679_Via_Pav_Nao_Pav_lin.shp
+679;Via Pav/Nao Pav.;pol;2490;679_Via_Pav_Nao_Pav_pol.shp
+679;Via Pav/Nao Pav.;pto;70;679_Via_Pav_Nao_Pav_pto.shp
+679;Via Pav/Nao Pav.;txt;7;679_Via_Pav_Nao_Pav_txt.shp
+680;Malha Urbana;pol;57412;680_Malha_Urbana_pol.shp
+680;Malha Urbana;lin;2114;680_Malha_Urbana_lin.shp
+680;Malha Urbana;pto;10;680_Malha_Urbana_pto.shp
+685;Postes;pto;45052;685_Postes_pto.shp
+690;Loteamento;lin;27783;690_Loteamento_lin.shp
+690;Loteamento;pol;1738;690_Loteamento_pol.shp
+690;Loteamento;txt;18;690_Loteamento_txt.shp
+690;Loteamento;pto;1;690_Loteamento_pto.shp
+700;Titulo;txt;2;700_Titulo_txt.shp
+749;Asfalto;lin;1979;749_Asfalto_lin.shp
+749;Asfalto;pto;30;749_Asfalto_pto.shp
+751;Asfalto - Adm. Direta;lin;53;751_Asfalto_Adm_Direta_lin.shp
+752;Aafalto em Execucao;lin;1;752_Aafalto_em_Execucao_lin.shp
+753;Legenda Asfalto;pol;1;753_Legenda_Asfalto_pol.shp
+753;Legenda Asfalto;txt;6;753_Legenda_Asfalto_txt.shp
+754;Nome de Rua;txt;2449;754_Nome_de_Rua_txt.shp
+754;Nome de Rua;pto;1;754_Nome_de_Rua_pto.shp
+756;Logradouro;txt;985;756_Logradouro_txt.shp
+798;Quadra;pol;3747;798_Quadra_pol.shp
+798;Quadra;lin;444;798_Quadra_lin.shp
+798;Quadra;pto;7;798_Quadra_pto.shp
+799;Pracas;pol;5;799_Pracas_pol.shp
+799;Pracas;lin;7;799_Pracas_lin.shp
+800;TextosPracas;txt;9;800_TextosPracas_txt.shp
+801;TextosDiversos;txt;18;801_TextosDiversos_txt.shp
+802;PontosNotaveis;pol;2;802_PontosNotaveis_pol.shp
+802;PontosNotaveis;lin;1;802_PontosNotaveis_lin.shp
+803;TextosPontosNotaveis;txt;3;803_TextosPontosNotaveis_txt.shp
+804;N.o Quadras (Cartorio);txt;3826;804_N_o_Quadras_Cartorio_txt.shp
+804;N.o Quadras (Cartorio);pol;1;804_N_o_Quadras_Cartorio_pol.shp
+806;Numero de Lotes;txt;37385;806_Numero_de_Lotes_txt.shp
+807;N.o Quadras (PMD);txt;3281;807_N_o_Quadras_PMD_txt.shp
+807;N.o Quadras (PMD);lin;1;807_N_o_Quadras_PMD_lin.shp
+810;Irregulares;lin;420;810_Irregulares_lin.shp
+810;Irregulares;pol;38;810_Irregulares_pol.shp
+810;Irregulares;txt;4;810_Irregulares_txt.shp
+850;Coordenadas UTM;txt;842;850_Coordenadas_UTM_txt.shp
+850;Coordenadas UTM;lin;840;850_Coordenadas_UTM_lin.shp
+850;Coordenadas UTM;pto;1;850_Coordenadas_UTM_pto.shp
+855;Logo Vermelho;pol;2;855_Logo_Vermelho_pol.shp
+856;Logo Azul;pol;4;856_Logo_Azul_pol.shp
+856;Logo Azul;txt;1;856_Logo_Azul_txt.shp
+857;Logo PLT;pol;6;857_Logo_PLT_pol.shp
+858;Fonte;txt;1;858_Fonte_txt.shp
+870;Chacaras;lin;213;870_Chacaras_lin.shp
+870;Chacaras;pol;128;870_Chacaras_pol.shp
+870;Chacaras;pto;15;870_Chacaras_pto.shp
+871;Numero de Chacaras;txt;296;871_Numero_de_Chacaras_txt.shp
+923;Hachuras;pol;9;923_Hachuras_pol.shp
+923;Hachuras;lin;1;923_Hachuras_lin.shp
+924;ESTRADAS;lin;287;924_ESTRADAS_lin.shp
+925;Texto das Fazendas;txt;800;925_Texto_das_Fazendas_txt.shp
+925;Texto das Fazendas;lin;1;925_Texto_das_Fazendas_lin.shp
+926;TEXTO DOS DISTRITOS;txt;50;926_TEXTO_DOS_DISTRITOS_txt.shp
+926;TEXTO DOS DISTRITOS;lin;18;926_TEXTO_DOS_DISTRITOS_lin.shp
+927;Texto das Legendas;txt;260;927_Texto_das_Legendas_txt.shp
+927;Texto das Legendas;lin;211;927_Texto_das_Legendas_lin.shp
+928;Textos dos Rios2;txt;184;928_Textos_dos_Rios2_txt.shp
+929;Texto dos Rios;txt;91;929_Texto_dos_Rios_txt.shp
+930;Tabela da Legenda;lin;72;930_Tabela_da_Legenda_lin.shp
+930;Tabela da Legenda;pol;1;930_Tabela_da_Legenda_pol.shp
+931;Textos Rios 3;txt;243;931_Textos_Rios_3_txt.shp
+932;Sede dos Distritos;pto;9;932_Sede_dos_Distritos_pto.shp
+933;Nome Distritos;txt;11;933_Nome_Distritos_txt.shp
+934;Pontes;lin;18;934_Pontes_lin.shp
+934;Pontes;pto;4;934_Pontes_pto.shp
+934;Pontes;txt;2;934_Pontes_txt.shp
+935;Textos Rios 1;txt;117;935_Textos_Rios_1_txt.shp
+936;Reserva Indigena;pol;1;936_Reserva_Indigena_pol.shp
+937;BR-rodovia federal;lin;4;937_BR_rodovia_federal_lin.shp
+938;MS-rod estadual pavimen;lin;7;938_MS_rod_estadual_pavimen_lin.shp
+939;MS-rod estadual nao pav;lin;7;939_MS_rod_estadual_nao_pav_lin.shp
+940;BR's Principais;lin;6;940_BR_s_Principais_lin.shp
+941;Nomes Distritos1;txt;11;941_Nomes_Distritos1_txt.shp
+942;Nomes Distritos2;txt;11;942_Nomes_Distritos2_txt.shp
+952;DIVISAS SECAS;lin;3;952_DIVISAS_SECAS_lin.shp
+953;RIOS;lin;71;953_RIOS_lin.shp
+954;Titulo;txt;1;954_Titulo_txt.shp
+955;Legenda;txt;17;955_Legenda_txt.shp
+955;Legenda;lin;1;955_Legenda_lin.shp
+955;Legenda;pol;1;955_Legenda_pol.shp
+956;Pontos;pto;3;956_Pontos_pto.shp
+961;CÓRREGOS_INTERNOS;lin;124;961_CORREGOS_INTERNOS_lin.shp
+961;CÓRREGOS_INTERNOS;pol;1;961_CORREGOS_INTERNOS_pol.shp
+962;Lagoa;pol;16;962_Lagoa_pol.shp
+963;Curva_de_Nivel;lin;37;963_Curva_de_Nivel_lin.shp
+963;Curva_de_Nivel;pol;22;963_Curva_de_Nivel_pol.shp
+965;Malha de Coordenadas;lin;151;965_Malha_de_Coordenadas_lin.shp
+965;Malha de Coordenadas;txt;110;965_Malha_de_Coordenadas_txt.shp
+968;Trilho;lin;6;968_Trilho_lin.shp
+970;Rascunho;lin;4;970_Rascunho_lin.shp
+971;Texto das Estradas;lin;4;971_Texto_das_Estradas_lin.shp
+971;Texto das Estradas;txt;290;971_Texto_das_Estradas_txt.shp
+972;Divisa_de_Vila_Formos;lin;1;972_Divisa_de_Vila_Formos_lin.shp
+973;Divisa_de_Vila_Vargas;lin;5;973_Divisa_de_Vila_Vargas_lin.shp
+974;DIVISA_DE_PANAMBI;lin;1;974_DIVISA_DE_PANAMBI_lin.shp
+975;Divisa_de_Itaum;lin;1;975_Divisa_de_Itaum_lin.shp
+976;Divisa_de_Indápolis;lin;1;976_Divisa_de_Indapolis_lin.shp
+977;DIVISA_DE_PICADINHA;lin;1;977_DIVISA_DE_PICADINHA_lin.shp
+978;DIVISA_DE_DOURADOS;lin;3;978_DIVISA_DE_DOURADOS_lin.shp
+980;SEDE dos distritos;pto;9;980_SEDE_dos_distritos_pto.shp
+982;PropriedadeRural;pol;404;982_PropriedadeRural_pol.shp
+983;Dist_Estrada;txt;353;983_Dist_Estrada_txt.shp
+984;Num_Marco;txt;36;984_Num_Marco_txt.shp
+990;Corte Novo;pol;1;990_Corte_Novo_pol.shp

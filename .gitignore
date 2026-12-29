@@ -1,0 +1,10 @@
+# arquivos originais do CD (instaladores, licenças, bancos): ficam só no computador
+app_geodourados/
+*.max
+*.mdb
+*.dat
+# temporários
+*_antes_do_layout.qgz
+*.aux.xml
+*.qgz~
+__pycache__/
